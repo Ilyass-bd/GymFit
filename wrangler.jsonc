@@ -1,0 +1,9 @@
+{
+  // One free Cloudflare Worker serves both the site (dist/) and the registration API.
+  "name": "gymfit",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-10-01",
+  "assets": { "directory": "dist", "run_worker_first": ["/api/*"] },
+  // The id of the online database, as printed by "wrangler d1 create".
+  "d1_databases": [{ "binding": "DB", "database_name": "gymfit", "database_id": "1f79d5e6-798a-43ac-ad5b-2cd940c62659" }]
+}

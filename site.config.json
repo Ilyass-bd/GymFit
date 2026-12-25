@@ -1,0 +1,44 @@
+{
+  "name": "GymFit",
+  "tagline": { "fr": "Salle de sport", "en": "Gym", "ar": "قاعة رياضية" },
+  "description": { "fr": "Abonnements, planning des cours, horaires femmes, coachs et essai gratuit.", "en": "Memberships, class timetable, women’s hours, coaches and a free trial.", "ar": "الاشتراكات وبرنامج الحصص وأوقات النساء والمدربون وحصة تجريبية مجانية." },
+  "logo": "logo.svg",
+  "whatsappNumber": "",
+  "phone": "+212 5 22 00 00 00",
+  "address": { "fr": "12 avenue Exemple, Casablanca", "en": "12 Example Avenue, Casablanca", "ar": "12 شارع المثال، الدار البيضاء" },
+  "mapsQuery": "12 avenue Exemple, Casablanca",
+  "hours": { "week": ["06:00", "23:00"], "sunday": ["09:00", "14:00"] },
+  "womenHours": ["09:00", "12:00"],
+  "replyWithin": { "fr": "sous 24 heures", "en": "within 24 hours", "ar": "خلال 24 ساعة" },
+  "colors": { "bg": "#f2f4f7", "ink": "#14161c", "muted": "#4b5160", "card": "#ffffff", "line": "#d5d9e0", "blue": "#1f5fd1", "red": "#c9251e", "yellow": "#f4c20d", "green": "#1c7c45", "pink": "#ff9ec4", "lime": "#c6f04a", "sky": "#8fd3ff", "tang": "#ffb04a" },
+  "darkColors": { "bg": "#101218", "ink": "#f2f4f7", "muted": "#aeb5c3", "card": "#1b1e27", "line": "#333846", "blue": "#7aa7ff", "red": "#ff8a84", "yellow": "#ffd43b", "green": "#63d391", "pink": "#ff9ec4", "lime": "#c6f04a", "sky": "#8fd3ff", "tang": "#ffb04a" },
+  "plans": [
+    { "id": "m1", "months": 1, "price": 300, "plates": ["yellow"] },
+    { "id": "m3", "months": 3, "price": 810, "plates": ["yellow", "blue"] },
+    { "id": "m12", "months": 12, "price": 2640, "plates": ["yellow", "blue", "red"] }
+  ],
+  "includes": { "fr": ["Salle de musculation en libre accès", "Tous les cours collectifs", "Vestiaires et douches", "Premier bilan avec un coach"], "en": ["Open access to the weights room", "All group classes", "Changing rooms and showers", "A first check-up with a coach"], "ar": ["ولوج حر لقاعة الأثقال", "جميع الحصص الجماعية", "غرف تغيير الملابس والدوش", "تقييم أول مع مدرب"] },
+  "coaches": [
+    { "id": "nadia", "name": "Nadia", "tint": "pink", "role": { "fr": "Force et cours femmes", "en": "Strength and women’s classes", "ar": "القوة وحصص النساء" } },
+    { "id": "yassine", "name": "Yassine", "tint": "tang", "role": { "fr": "Boxe et cardio", "en": "Boxing and cardio", "ar": "الملاكمة وتمارين القلب" } },
+    { "id": "salma", "name": "Salma", "tint": "sky", "role": { "fr": "Reprise en douceur", "en": "Gentle return to sport", "ar": "العودة التدريجية للرياضة" } },
+    { "id": "karim", "name": "Karim", "tint": "lime", "role": { "fr": "Prise de muscle", "en": "Muscle building", "ar": "بناء العضلات" } }
+  ],
+  "classTypes": {
+    "cardio": { "tint": "sky", "name": { "fr": "Cardio", "en": "Cardio", "ar": "تمارين القلب" } },
+    "strength": { "tint": "pink", "name": { "fr": "Force", "en": "Strength", "ar": "القوة" } },
+    "boxing": { "tint": "tang", "name": { "fr": "Boxe", "en": "Boxing", "ar": "الملاكمة" } },
+    "mobility": { "tint": "lime", "name": { "fr": "Mobilité", "en": "Mobility", "ar": "المرونة" } }
+  },
+  "classes": [
+    { "days": [1, 3, 5], "time": "07:00", "minutes": 45, "type": "cardio", "coach": "salma" },
+    { "days": [1, 3, 5], "time": "09:30", "minutes": 60, "type": "strength", "coach": "nadia", "women": true },
+    { "days": [2, 4, 6], "time": "10:00", "minutes": 45, "type": "cardio", "coach": "nadia", "women": true },
+    { "days": [2, 4], "time": "12:30", "minutes": 30, "type": "mobility", "coach": "salma" },
+    { "days": [1, 2, 3, 4], "time": "18:00", "minutes": 60, "type": "strength", "coach": "karim" },
+    { "days": [1, 3, 5], "time": "19:15", "minutes": 60, "type": "boxing", "coach": "yassine" },
+    { "days": [2, 4], "time": "20:30", "minutes": 45, "type": "cardio", "coach": "yassine" },
+    { "days": [6], "time": "17:00", "minutes": 60, "type": "boxing", "coach": "yassine" },
+    { "days": [7], "time": "10:00", "minutes": 45, "type": "mobility", "coach": "salma" }
+  ]
+}
