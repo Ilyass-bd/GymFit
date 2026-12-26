@@ -80,6 +80,7 @@ export default function App() {
       <main id="main" className="site" tabIndex={-1}>
         <Barbell t={t} lang={lang} plan={plan} choose={setPlan} />
         <Timetable t={t} lang={lang} book={book} />
+        <img className="photo-band" src={`${import.meta.env.BASE_URL}photos/gym.webp`} alt="" width="1200" height="800" loading="lazy" />
         <section aria-labelledby="coaches-title">
           <h2 id="coaches-title">{t.coaches}</h2>
           <ul className="coaches">
